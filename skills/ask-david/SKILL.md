@@ -15,7 +15,7 @@ description: >-
 # ask-david
 
 Las posiciones técnicas de David viven en notas de Hebra, en el espacio compartido
-"dualhand", carpeta `30-39 equipo/31 forma de trabajar/31.11 ask-david`. Esta skill
+"dualhand", carpeta `20-29 productos, proveedores y procesos/24 procesos y procedimientos/24.12 ask-david`. Esta skill
 las consulta con el MCP de Hebra y responde citándolas. No inventa posiciones: lo
 que no está escrito se le pregunta a David.
 
@@ -33,7 +33,7 @@ que hay que conectar el MCP de Hebra (ver el README del repo `fodaveg/ask-david`
 1. Busca el espacio y lee el índice. `hebra_list_spaces` devuelve `spaceId` y `name`
    (`name` puede ser `null`). Empieza por el espacio llamado dualhand, sin distinguir
    mayúsculas; si no hay nombre, prueba cada `spaceId`. Usa `hebra_read_note` con
-   `space` = ese id, `title` = `31.11 ask-david: índice` y `heading` =
+   `space` = ese id, `title` = `24.12 ask-david: índice` y `heading` =
    `Qué hay en cada nota`. El espacio que devuelve la nota es dualhand; la tabla dice
    qué nota cubre cada tema.
 2. Pasa ese `spaceId` como `space` en TODAS las llamadas siguientes. Sin `space`, el
@@ -41,7 +41,7 @@ que hay que conectar el MCP de Hebra (ver el README del repo `fodaveg/ask-david`
 3. Mira los apartados de la nota elegida con `hebra_note_outline` (por `title`).
 4. Lee solo el apartado que necesitas: `hebra_read_note` con `title` y `heading`.
    Para un término exacto en todas las notas, `hebra_grep` con `folder` =
-   `30-39 equipo/31 forma de trabajar/31.11 ask-david`.
+   `20-29 productos, proveedores y procesos/24 procesos y procedimientos/24.12 ask-david`.
 5. No cargues las notas enteras ni todas a la vez: lee por apartados.
 
 ## Cómo se responde
@@ -53,7 +53,7 @@ que hay que conectar el MCP de Hebra (ver el README del repo `fodaveg/ask-david`
 - Las reglas del repositorio donde se trabaja (CLAUDE.md, AGENTS.md, SPEC, docs)
   mandan sobre ask-david en lo que fijen de ese repo. ask-david da el criterio
   cuando el repo no lo fija.
-- La nota "31.11 Posiciones de David según Codex" es fuente en bruto, ya fundida en
+- La nota "24.12 Posiciones de David según Codex" es fuente en bruto, ya fundida en
   las demás. Úsala solo si las otras no cubren el tema, y dilo.
 
 ## Cuando no hay posición
